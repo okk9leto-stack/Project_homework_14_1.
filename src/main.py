@@ -1,59 +1,49 @@
-def main() -> None:
-    """Запускает приложение."""
-    print("Hello, world!")
-
-
-if __name__ == "__main__":
-    main()
-#     '''
-#     Вот твой шаблон: Python_Project_Template на GitHub: https://github.com/okk9leto-stack/Python_Project_Template
-# Как использовать его для следующего задания
-# Когда получишь новое задание, будешь делать так:
-# 1. Открой репозиторий шаблона на GitHub.
-# 2. Нажми Use this template → Create a new repository.
-# 3. Введи имя нового репозитория, например Project_homework_11_1.
-# 4. Выбери Private или Public в соответствии с требованиями задания.
-# 5. Нажми Create repository.
-# 6. Склонируй новый репозиторий на компьютер и открой его в PyCharm.
-# GitHub создаст самостоятельный репозиторий. Удалять связь с шаблоном вручную не потребуется.
-# Важный момент перед первым использованием
-# Твой шаблон сейчас содержит базовые main.py и тест, а также зависимости,
-# которые мы перенесли из прежнего проекта. Для будущих заданий их можно будет адаптировать
-# под требования преподавателя.
-# На этом настройка GitHub-шаблона завершена.
+# from src.categories import Category
+# from src.products import Product
 #
-# Давай разберём пункт 6 пошагово: как склонировать новый репозиторий GitHub на компьютер и открыть его в PyCharm.
-# Важно: клонировать нужно репозиторий, созданный через Use this template, например Project_homework_11_1,
-# а не сам Python_Project_Template. Тогда у нового проекта будет собственный репозиторий.
-# Шаг 1. Скопируй ссылку нового репозитория
-# 1. Открой GitHub и перейди в репозиторий, который создала через Use this template → Create a new repository.
-# 2. Нажми зелёную кнопку Code.
-# 3. Выбери вкладку HTTPS.
-# 4. Нажми кнопку копирования ссылки.
-# Ссылка будет выглядеть примерно так:
-# https://github.com/okk9leto-stack/Project_homework_11_1.git
-# Это пример — используй ссылку именно своего нового репозитория.
-# Шаг 2. Клонируем репозиторий в PyCharm
-# Когда скопируешь ссылку:
-# 1. Открой PyCharm.
-# 2. На стартовом экране выбери Get from VCS. Если проект уже открыт, выбери File → New → Project from Version Control.
-# 3. В поле URL вставь скопированную ссылку.
-# 4. В поле Directory укажи папку, куда сохранить проект, например:
-#    C:\Users\Oksana\PycharmProjects\Project_homework_11_1
-# 5. Нажми Clone и дождись окончания загрузки.
-# Если PyCharm спросит, доверяешь ли ты проекту, подтверди, что доверяешь своему репозиторию.
-# Шаг 3. Настраиваем Python и Poetry
-# После клонирования у проекта появятся файлы шаблона, но его виртуальное окружение автоматически
-# не скопируется — это нормально.
-# Открой терминал PyCharm в новой папке и выполни:
-# poetry env use python
-# poetry install
+# if __name__ == "__main__":
+#     product1 = Product("Samsung Galaxy S23 Ultra", "256GB, Серый цвет, 200MP камера", 180000.0, 5)
+#     product2 = Product("Iphone 15", "512GB, Gray space", 210000.0, 8)
+#     product3 = Product("Xiaomi Redmi Note 11", "1024GB, Синий", 31000.0, 14)
 #
+#     print(product1.name)
+#     print(product1.description)
+#     print(product1.price)
+#     print(product1.quantity)
 #
-# Первая команда создаст отдельное виртуальное окружение для нового проекта, вторая установит зависимости.
-# Затем проверь тесты:
-# poetry run pytest -v
+#     print(product2.name)
+#     print(product2.description)
+#     print(product2.price)
+#     print(product2.quantity)
 #
+#     print(product3.name)
+#     print(product3.description)
+#     print(product3.price)
+#     print(product3.quantity)
 #
-# Если тест пройдёт, можно работать дальше.
-#     '''
+#     category1 = Category(
+#         "Смартфоны",
+#         "Смартфоны, как средство не только коммуникации, но и получения дополнительных " "функций для удобства жизни",
+#         [product1, product2, product3],
+#     )
+#
+#     print(category1.name == "Смартфоны")
+#     print(category1.description)
+#     print(len(category1.products))
+#     print(category1.category_count)
+#     print(category1.product_count)
+#
+#     product4 = Product('55" QLED 4K', "Фоновая подсветка", 123000.0, 7)
+#     category2 = Category(
+#         "Телевизоры",
+#         "Современный телевизор, который позволяет наслаждаться просмотром, станет " "вашим другом и помощником",
+#         [product4],
+#     )
+#
+#     print(category2.name)
+#     print(category2.description)
+#     print(len(category2.products))
+#     print(category2.products)
+#
+#     print(Category.category_count)
+#     print(Category.product_count)

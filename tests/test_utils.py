@@ -21,10 +21,10 @@ def test_load_categories_from_json(json_file):  # @pytest.fixture
 
     assert category.name == "Смартфоны"
     assert category.description == "Мобильные телефоны"
-    assert len(category.products) == 2
+    assert len(category._Category__products) == 2  # тут проверка приватного
 
     # Проверяем инициализацию Product:
-    product = category.products[0]
+    product = category._Category__products[0]  # тут проверка приватного
 
     assert isinstance(product, Product)
     assert product.name == "Samsung"

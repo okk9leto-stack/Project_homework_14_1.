@@ -224,5 +224,5 @@ __marimo__/
 *.log
 __pycache__/
 .pytest_cache/
-htmlcov/
+#htmlcov/
 .coverage
